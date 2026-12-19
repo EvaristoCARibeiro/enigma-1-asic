@@ -3,7 +3,7 @@
 A hardware version of the WWII Enigma I cipher machine, written in SystemVerilog and taken through verification and physical layout as the final project for Digital Integrated Circuits (CSE 30342, Fall 2026).
 
 <p align="center">
-  <img src="images/layout.png" alt="Top view of the placed and routed chip" width="600">
+  <img src="images/layout.png" alt="Top view of the final chip layout" width="500">
 </p>
 
 ## Background
@@ -65,12 +65,12 @@ The testbench drives the chip the way a user would, and results are compared aga
 
 It also covers invalid letters, simultaneous button presses and reset from every state.
 
-- **State and transition coverage:** 100%
-- **Block coverage:** 97.35%
+- **FSM coverage:** 100% of states and transitions
+- **Block coverage:** over 95% (97.35%)
 
 ## Physical design
 
-The design was taken through synthesis, place and route in a TSMC 180 nm process using Cadence tools, inside a 32-pad frame. In the layout above, the colored cluster is the Enigma logic.
+The design was taken through synthesis, place and route in a TSMC 180 nm process using Cadence tools, inside a 32-pad frame. In the layout above, the small speckled cluster near the top left is the Enigma logic, surrounded by the pad ring, seal ring and dummy fill.
 
 - **Pins:** 19 signal pins, plus test and power pads
 - **Design for test:** 8 scan chains, 98.84% fault coverage from automatic test pattern generation
